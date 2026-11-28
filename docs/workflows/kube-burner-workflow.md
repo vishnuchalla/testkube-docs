@@ -43,7 +43,7 @@ spec:
               jobType: create
               jobIterations: {{ config.iterations }}
               qps: {{ config.qps }}
-              burst: {{ config.qps }}
+              burst: {{ config.burst }}
               namespace: kube-burner-pod-density
               namespacedIterations: true
               preLoadImages: false
